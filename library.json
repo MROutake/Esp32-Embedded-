@@ -1,0 +1,15 @@
+{
+  "name": "EmbeddedESP32",
+  "version": "0.1.0",
+  "description": "Gemeinsame Basis fuer alle Libs: abstrakte Hardware-Interfaces (GPIO, Zeit, Analog, PWM, Log) mit realer Arduino/ESP32-Implementierung, CppUTest-Mock und PC-Simulation.",
+  "keywords": ["hal", "esp32", "mock", "simulation", "cpputest"],
+  "frameworks": "*",
+  "platforms": "*",
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src"
+  },
+  "export": {
+    "exclude": ["test", ".pio"]
+  }
+}
